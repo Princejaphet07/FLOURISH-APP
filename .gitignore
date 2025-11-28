@@ -1,0 +1,9 @@
+".env" 
+.env 
+node_modules/ 
+.expo/ 
+Admin/server/serviceAccountKey.json 
+node_modules 
+.env 
+dist 
+.env 

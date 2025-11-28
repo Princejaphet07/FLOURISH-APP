@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "FlourishPH",
+    "slug": "FlourishPH",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icons.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/icons.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icons.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.flourish"
+    },
+    "web": {
+      "favicon": "./assets/flourish.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b315f160-bfcf-4fd8-b19c-6849d46e7ebd"
+      }
+    }
+  }
+}
